@@ -3829,20 +3829,41 @@ p:last-child {
 .footer-bottom {
   padding-top: 28px;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  gap: 20px;
   font-size: 0.84rem;
   color: rgba(226, 232, 240, 0.55);
   padding-bottom: 28px;
+}
+
+.footer-bottom-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
 }
 
 .footer-bottom p {
   margin: 0;
   color: rgba(226, 232, 240, 0.55);
   font-size: 0.84rem;
+}
+
+.footer-bottom p.footer-venture {
+  font-size: 0.76rem;
+  color: rgba(226, 232, 240, 0.52);
+  line-height: 1.45;
+}
+
+.footer-venture-name {
+  display: inline-block;
+  max-width: 100%;
+  color: #C4B5FD;
+  font-weight: 700;
+  letter-spacing: 0.015em;
 }
 
 .footer-made-with {
@@ -3976,7 +3997,10 @@ p:last-child {
 .footer-legal-links {
   display: flex;
   align-items: center;
+  justify-content: flex-end;
+  justify-self: end;
   gap: 12px;
+  flex-wrap: wrap;
 }
 
 .footer-dot-sep {

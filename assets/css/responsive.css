@@ -176,6 +176,23 @@
     border-right: none;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   }
+
+  .footer-bottom {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    gap: 14px;
+  }
+
+  .footer-bottom-left {
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-legal-links {
+    justify-content: center;
+    justify-self: center;
+  }
 }
 
 /* Tablets & Large Phones (max-width: 768px) */
@@ -692,8 +709,12 @@
   }
 
   .footer-bottom {
-    flex-direction: column;
+    gap: 12px;
     text-align: center;
+  }
+
+  .footer-bottom p.footer-venture {
+    font-size: 0.74rem;
   }
 
   .footer-legal-links {
@@ -712,5 +733,9 @@
 
   .footer-brand img {
     height: 58px;
+  }
+
+  .footer-bottom p.footer-venture {
+    font-size: 0.7rem;
   }
 }
